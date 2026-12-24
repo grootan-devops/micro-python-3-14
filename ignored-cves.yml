@@ -1,4 +1,6 @@
-image: []
+image:
+  - id: CVE-2023-49092
+    reason: "Marvin timing side-channel in the rsa 0.9.x crate statically linked into the upstream uv/uvx binaries via reqsign; uv performs no RSA private-key decryption on an attacker-observable path, and no uv release ships rsa 0.10.x yet. Remove once uv upgrades."
 iac:
   chart: []
   terraform: []

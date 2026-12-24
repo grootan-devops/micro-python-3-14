@@ -16,3 +16,5 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - GitHub Actions build, smoke-test, security-scan, and release workflows on `github-ci-library` `1.6.0`.
 - Renovate annotation for `python/cpython` pinned to the `3.14.x` series, so Renovate only
   proposes 3.14 patch updates instead of the newest upstream release.
+- Suppressed `CVE-2023-49092` in `ignored-cves.yml`: the `rsa` 0.9.x crate is bundled in the
+  upstream `uv` binary and no `uv` release ships the fixed `rsa` 0.10.x yet.
